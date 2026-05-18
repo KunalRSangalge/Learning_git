@@ -1,1 +1,12 @@
-git branch  - shows all branches , git dosent recognize branch if initial commit is not made
+git branch : shows all branches , git dosent recognize branch if initial commit is not made
+             do an initial commit so that master branch is recognized
+.git : database/brain that keeps track of all the timelines and all
+
+git add
+git commit -m ""
+
+git log : gives all logs
+git log --oneline  : gives in one line
+
+.gitignore : create in the same level as .git / parent repo
+
