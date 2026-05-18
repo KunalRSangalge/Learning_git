@@ -1,1 +1,9 @@
 im(kunal) on master branch (lol) editing this file (fixed the bug).
+im on master branch editing this file.
+
+
+custom while resolving : xpoeifepofegrg
+
+hi im in conflict_branch_2 and im fixing something here
+lol hi again im kunal in conflict_branch_2
+    
