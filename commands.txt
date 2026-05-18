@@ -20,5 +20,13 @@ git switch master :first go to master branch
 git checkout -b NameOfBranch
 git switch -c NameOfBranch   (newer)
 
+merging:
+go to master branch and type this merge command
+git merge new_branch_1 -m "message"
+then we have to commit this 'merge commit'
+
+2 merges - 
+fast forward merge - if there are no commits in the master branch before merging 
+not fast forward merge - if there are commits in master branch before merging
 
 
