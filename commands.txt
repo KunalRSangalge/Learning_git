@@ -1,0 +1,1 @@
+git branch  - shows all branches , git dosent recognize branch if initial commit is not made
