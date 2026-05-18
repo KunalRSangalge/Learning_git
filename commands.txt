@@ -36,3 +36,5 @@ solution:
 git merge --abort : aborts the merge 
 
 use the conflict editor to accept either or both of the changes 
+
+manually solve the conflict - customizable
