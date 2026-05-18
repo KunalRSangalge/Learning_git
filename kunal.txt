@@ -1,1 +1,4 @@
 im on master branch editing this file.
+
+hi im in conflict_branch_2 and im fixing something here
+lol hi again im kunal in conflict_branch_2
