@@ -10,3 +10,23 @@ git log --oneline  : gives in one line
 
 .gitignore : create in the same level as .git / parent repo
 
+git doesnt track empty folder but if you want git to track the empty folder, you can put this inside the empty folder:
+.gitkeep  
+
+creating and working with branches (always better to create branch from master):-
+git switch master :first go to master branch 
+
+2 ways:
+git checkout -b NameOfBranch
+git switch -c NameOfBranch   (newer)
+
+merging:
+go to master branch and type this merge command
+git merge new_branch_1 -m "message"
+then we have to commit this 'merge commit'
+
+2 merges - 
+fast forward merge - if there are no commits in the master branch before merging 
+not fast forward merge - if there are commits in master branch before merging
+
+
