@@ -30,3 +30,9 @@ fast forward merge - if there are no commits in the master branch before merging
 not fast forward merge - if there are commits in master branch before merging
 
 
+MERGE CONFLICT 
+when same line fixed in branch and in master differently, there will be conflict when we merge
+solution:
+git merge --abort : aborts the merge 
+
+use the conflict editor to accept either or both of the changes 
