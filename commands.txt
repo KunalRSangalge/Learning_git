@@ -61,3 +61,13 @@ so while merging particular commits - that commit will be given new commit_id
 
 go to master branch:
 git cherry-pick commit_id : you can give multiple commit_id also but SHOULD BE IN ORDER
+
+GIT STASHING -
+stash is a stack/temporary memory which helps to stash your code temporarily while you work on some other branch
+this git stash is available for all the branches of your repo
+git stash push -m "message" : stores in stash
+git stash list : gives list of all stashes
+git stash apply : applies top of stash stack to the branch
+
+so after commiting and all, you can remove the stash
+git stash pop
