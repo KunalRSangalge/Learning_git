@@ -50,3 +50,14 @@ MOVING BACK commits
 git reset --hard head~1
 git reset --hard commit_id : better way
 you can get the commit_id from the git reflog command
+
+MOVING BACK from staged --> unstaged
+git reset
+
+CHERRY PICK
+when we create the brach , if we merge - all the commits of branch will be merged in master
+but if we want only specific commits to merge - cherry picking
+so while merging particular commits - that commit will be given new commit_id
+
+go to master branch:
+git cherry-pick commit_id : you can give multiple commit_id also but SHOULD BE IN ORDER
