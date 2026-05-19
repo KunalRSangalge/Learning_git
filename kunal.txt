@@ -6,4 +6,5 @@ custom while resolving : xpoeifepofegrg
 
 hi im in conflict_branch_2 and im fixing something here
 lol hi again im kunal in conflict_branch_2
-    
+
+im editing this from the rebase_branch then i will rebase it in the master branch
