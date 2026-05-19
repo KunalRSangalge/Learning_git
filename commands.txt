@@ -43,3 +43,10 @@ REBASE
 we can move the branch to the latest (head) of the master
 goto the branch :
 git rebase master
+
+
+MOVING BACK commits
+2 ways:
+git reset --hard head~1
+git reset --hard commit_id : better way
+you can get the commit_id from the git reflog command
